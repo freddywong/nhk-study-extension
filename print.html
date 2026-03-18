@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NHK Study — Print</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #222;
+      line-height: 1.6;
+    }
+    h1 { font-size: 1.3rem; margin-bottom: 4px; }
+    .meta { font-size: 13px; color: #888; margin-bottom: 24px; }
+    .meta a { color: #1a73e8; }
+    .para-section { margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid #ddd; }
+    .para-section:last-child { border-bottom: none; }
+    .original { background: #f5f5f5; padding: 10px 12px; border-radius: 4px; font-size: 15px; line-height: 2.2; margin-bottom: 8px; }
+    .original ruby { ruby-position: over; }
+    .original rt { font-size: 0.55em; color: #666; }
+    .translation { font-size: 14px; margin-bottom: 12px; color: #333; }
+    .sub-heading { font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; color: #666; margin: 10px 0 4px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-bottom: 8px; }
+    th { text-align: left; font-weight: 600; padding: 3px 8px 3px 0; border-bottom: 1px solid #ccc; color: #555; }
+    td { padding: 3px 8px 3px 0; border-bottom: 1px solid #eee; }
+    table ruby rt { font-size: 0.7em; color: #666; }
+    ul.grammar { list-style: none; padding: 0; margin: 0; }
+    ul.grammar li { margin-bottom: 4px; font-size: 13px; line-height: 1.5; }
+    ul.grammar li strong { color: #1a73e8; }
+    @media print {
+      body { margin: 0; padding: 10px; }
+      .no-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div id="content"></div>
+  <script src="print.js"></script>
+</body>
+</html>
